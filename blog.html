@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog | Dnyaneshwar Kotule</title>
+    <meta name="description" content="Explore web development, programming, technology and career articles by Dnyaneshwar Kotule.">
+    <meta name="author" content="Dnyaneshwar Kotule">
+    <meta name="theme-color" content="#080b18">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">DK<span>.</span></a>
+
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="certifications.html">Certificates</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" type="button" aria-label="Switch theme">🌙</button>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="blog-hero">
+    <div class="container fade-in">
+        <span class="eyebrow">MY KNOWLEDGE & EXPERIENCES</span>
+
+        <h1>Explore My <span class="highlight">Blog</span></h1>
+
+        <p>
+            Insights, tutorials and experiences about web development,
+            programming, technology and my developer journey.
+        </p>
+
+        <a href="#articles" class="btn">Explore Articles ↓</a>
+    </div>
+</section>
+
+<!-- LATEST ARTICLE -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-title">
+            <span class="eyebrow">EDITOR'S PICK</span>
+            <h2>Featured <span class="highlight">Article</span></h2>
+        </div>
+
+        <article class="featured-blog">
+            <div class="featured-visual">
+                <span>FEATURED ARTICLE</span>
+                <strong>WEB<br>DEVELOPMENT</strong>
+            </div>
+
+            <div class="featured-content">
+                <span class="blog-tag">Web Development</span>
+                <h2>My Journey into Web Development</h2>
+
+                <p>
+                    Discover the fundamentals of web development,
+                    my learning journey and the technologies
+                    that help build modern websites.
+                </p>
+
+                <div class="blog-meta">
+                    <span>By Dnyaneshwar Kotule</span>
+                    <span>5 min read</span>
+                </div>
+
+                <a href="blog-journey.html" class="btn">
+                    Read Featured Article →
+                </a>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- ARTICLES -->
+<section class="section" id="articles">
+    <div class="container">
+
+        <div class="section-title">
+            <span class="eyebrow">EXPLORE & LEARN</span>
+            <h2>Latest <span class="highlight">Articles</span></h2>
+            <p>Explore tutorials, ideas and technical knowledge.</p>
+        </div>
+
+        <!-- SEARCH -->
+        <div class="blog-controls">
+
+            <div class="blog-search">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="blogSearch"
+                    placeholder="Search articles..."
+                    aria-label="Search articles">
+            </div>
+
+            <select id="blogCategory" aria-label="Select category">
+                <option value="all">All Categories</option>
+                <option value="web">Web Development</option>
+                <option value="programming">Programming</option>
+                <option value="technology">Technology</option>
+                <option value="career">Career</option>
+            </select>
+
+        </div>
+
+        <!-- CATEGORY BUTTONS -->
+        <div class="blog-categories">
+            <button class="category-btn active" data-filter="all">All</button>
+            <button class="category-btn" data-filter="web">Web Development</button>
+            <button class="category-btn" data-filter="programming">Programming</button>
+            <button class="category-btn" data-filter="technology">Technology</button>
+            <button class="category-btn" data-filter="career">Career</button>
+        </div>
+
+        <!-- BLOG GRID -->
+        <div class="blog-grid" id="blogGrid">
+
+            <article class="blog-card" data-category="web">
+                <div class="blog-cover cover-1">
+                    <span>HTML • CSS • JS</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Web Development</span>
+                    <h3>Getting Started with Web Development</h3>
+                    <p>Learn HTML, CSS and JavaScript fundamentals to build your first website.</p>
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                        <span>Beginner</span>
+                    </div>
+                    <a href="blog-web-development.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="programming">
+                <div class="blog-cover cover-2">
+                    <span>JAVASCRIPT</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Programming</span>
+                    <h3>Why JavaScript Is Important</h3>
+                    <p>Understand how JavaScript makes websites interactive and dynamic.</p>
+                    <div class="blog-meta">
+                        <span>6 min read</span>
+                        <span>Beginner</span>
+                    </div>
+                    <a href="blog-javascript.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="technology">
+                <div class="blog-cover cover-3">
+                    <span>ARTIFICIAL INTELLIGENCE</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Technology</span>
+                    <h3>Future of Artificial Intelligence</h3>
+                    <p>Explore AI developments and their impact on modern technology.</p>
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                        <span>Technology</span>
+                    </div>
+                    <a href="blog-ai.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="web">
+                <div class="blog-cover cover-4">
+                    <span>RESPONSIVE DESIGN</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Web Development</span>
+                    <h3>Importance of Responsive Web Design</h3>
+                    <p>Learn to create websites that work beautifully on every screen.</p>
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                        <span>Intermediate</span>
+                    </div>
+                    <a href="blog-responsive.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="career">
+                <div class="blog-cover cover-5">
+                    <span>DEVELOPER CAREER</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Career</span>
+                    <h3>How to Build a Developer Portfolio</h3>
+                    <p>Present your skills, projects and achievements professionally.</p>
+                    <div class="blog-meta">
+                        <span>4 min read</span>
+                        <span>Career</span>
+                    </div>
+                    <a href="blog-portfolio.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+            <article class="blog-card" data-category="programming">
+                <div class="blog-cover cover-6">
+                    <span>CODING SKILLS</span>
+                </div>
+                <div class="blog-card-content">
+                    <span class="blog-tag">Programming</span>
+                    <h3>Tips to Improve Programming Skills</h3>
+                    <p>Practical ways to improve coding habits and problem-solving skills.</p>
+                    <div class="blog-meta">
+                        <span>5 min read</span>
+                        <span>Beginner</span>
+                    </div>
+                    <a href="blog-coding-tips.html" class="blog-read-more">Read Article →</a>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noBlogs" class="blog-empty">
+            No articles found. Try another search or category.
+        </p>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="section blog-bottom">
+    <div class="container">
+        <div class="card blog-cta">
+            <span class="eyebrow">LET'S CONNECT</span>
+            <h2>Have an Idea or <span class="highlight">Suggestion?</span></h2>
+            <p>Let's discuss technology, projects and new opportunities.</p>
+            <a href="contact.html" class="btn">Contact Me →</a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p>© <span class="current-year">2026</span> Dnyaneshwar Kotule. All Rights Reserved.</p>
+        <p style="margin-top:10px;">Designed & Developed with ❤️</p>
+    </div>
+</footer>
+
+</body>
+</html>
