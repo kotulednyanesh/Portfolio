@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Experience | Dnyaneshwar Kotule</title>
+
+    <meta name="description"
+        content="Professional experience of Dnyaneshwar Kotule, Full Stack Developer Intern at Techrel Technology Pvt. Ltd.">
+
+    <meta name="author" content="Dnyaneshwar Kotule">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/script.js" defer></script>
+
+    <style>
+        .experience-hero {
+            padding: 90px 0;
+            text-align: center;
+            background: var(--surface2);
+        }
+
+        .experience-hero h1 {
+            font-size: clamp(38px, 5vw, 55px);
+            margin: 20px 0;
+        }
+
+        .experience-hero p {
+            color: var(--muted);
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .experience-timeline {
+            max-width: 850px;
+            margin: auto;
+            position: relative;
+        }
+
+        .experience-timeline::before {
+            content: "";
+            position: absolute;
+            left: 30px;
+            top: 15px;
+            bottom: 15px;
+            width: 3px;
+            background: var(--gradient);
+        }
+
+        .experience-item {
+            position: relative;
+            padding-left: 85px;
+            margin-bottom: 40px;
+        }
+
+        .experience-dot {
+            position: absolute;
+            left: 16px;
+            top: 30px;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: var(--surface);
+            border: 5px solid var(--primary);
+            z-index: 2;
+        }
+
+        .experience-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 35px;
+            box-shadow: var(--shadow);
+            transition: .3s;
+        }
+
+        .experience-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+        }
+
+        .experience-icon {
+            font-size: 40px;
+            margin-bottom: 18px;
+        }
+
+        .experience-card h3 {
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .company-name {
+            color: var(--primary);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .experience-date {
+            display: inline-block;
+            padding: 7px 16px;
+            background: var(--surface2);
+            color: var(--primary);
+            border-radius: 30px;
+            font-size: 13px;
+            font-weight: 700;
+            margin-bottom: 18px;
+        }
+
+        .experience-description {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .experience-status {
+            display: inline-block;
+            padding: 7px 14px;
+            border-radius: 30px;
+            background: rgba(22, 163, 74, .1);
+            color: #16a34a;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .experience-list {
+            list-style: none;
+            margin-top: 15px;
+        }
+
+        .experience-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .experience-list li::before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: 800;
+            margin-right: 12px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .tech-item {
+            padding: 8px 15px;
+            border-radius: 30px;
+            background: var(--surface2);
+            color: var(--primary);
+            border: 1px solid var(--border);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .experience-highlight {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: .3s;
+        }
+
+        .experience-highlight:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+        }
+
+        .experience-highlight h3 {
+            margin: 12px 0;
+        }
+
+        .experience-highlight p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .experience-cta {
+            text-align: center;
+            padding: 55px 25px;
+        }
+
+        .experience-cta p {
+            color: var(--muted);
+            margin: 20px 0 30px;
+        }
+
+        @media(max-width:760px) {
+            .experience-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width:600px) {
+            .experience-timeline::before {
+                left: 14px;
+            }
+
+            .experience-item {
+                padding-left: 42px;
+            }
+
+            .experience-dot {
+                left: 0;
+                width: 29px;
+                height: 29px;
+            }
+
+            .experience-card {
+                padding: 23px;
+            }
+
+            .experience-card h3 {
+                font-size: 21px;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DK<span>.</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="experience.html" class="active">Experience</a></li>
+                <li><a href="certifications.html">Certificates</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" type="button" aria-label="Switch theme">🌙</button>
+                <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="experience-hero">
+            <div class="container fade-in">
+
+                <span class="eyebrow">💼 Professional Journey</span>
+
+                <h1>
+                    My <span class="highlight">Experience</span>
+                </h1>
+
+                <p>
+                    My professional learning journey, practical exposure
+                    and experience in software development.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="eyebrow">Career Development</span>
+
+                    <h2>
+                        Professional <span class="highlight">Experience</span>
+                    </h2>
+
+                    <p>My practical exposure to the software development industry.</p>
+                </div>
+
+                <div class="experience-timeline">
+
+                    <div class="experience-item fade-in">
+
+                        <div class="experience-dot"></div>
+
+                        <article class="experience-card">
+
+                            <div class="experience-icon">💻</div>
+
+                            <span class="experience-date">
+                                4 Months
+                            </span>
+
+                            <h3>Full Stack Developer Intern</h3>
+
+                            <p class="company-name">
+                                Techrel Technology Pvt. Ltd.
+                            </p>
+
+                            <p class="experience-description">
+                                Completed a 4-month internship as a Full Stack
+                                Developer Intern at Techrel Technology Pvt. Ltd.
+                                During this internship, I gained practical exposure
+                                to software development, improved my technical
+                                knowledge and strengthened my programming
+                                and problem-solving abilities.
+                            </p>
+
+                            <span class="experience-status">
+                                Internship Completed
+                            </span>
+
+                            <div style="margin-top:25px;">
+
+                                <h4>Learning & Responsibilities</h4>
+
+                                <ul class="experience-list">
+                                    <li>Gained practical exposure to full-stack web development.</li>
+                                    <li>Improved programming and problem-solving skills.</li>
+                                    <li>Learned application development concepts and workflows.</li>
+                                    <li>Explored frontend and backend development practices.</li>
+                                    <li>Developed an understanding of debugging and testing.</li>
+                                </ul>
+
+                            </div>
+
+                            <div style="margin-top:25px;">
+
+                                <h4>Technical Areas</h4>
+
+                                <div class="tech-stack">
+                                    <span class="tech-item">Full Stack Development</span>
+                                    <span class="tech-item">Frontend Development</span>
+                                    <span class="tech-item">Backend Development</span>
+                                    <span class="tech-item">Database Concepts</span>
+                                    <span class="tech-item">Problem Solving</span>
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HIGHLIGHTS -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="section-title">
+                    <span class="eyebrow">What I Gained</span>
+
+                    <h2>
+                        Internship <span class="highlight">Highlights</span>
+                    </h2>
+
+                    <p>Knowledge and professional skills developed during my internship.</p>
+                </div>
+
+                <div class="experience-grid">
+
+                    <article class="experience-highlight">
+                        <div style="font-size:35px;">💻</div>
+                        <h3>Practical Learning</h3>
+                        <p>Gained practical exposure to software development.</p>
+                    </article>
+
+                    <article class="experience-highlight">
+                        <div style="font-size:35px;">🚀</div>
+                        <h3>Technical Growth</h3>
+                        <p>Improved my understanding of full-stack development.</p>
+                    </article>
+
+                    <article class="experience-highlight">
+                        <div style="font-size:35px;">🧠</div>
+                        <h3>Problem Solving</h3>
+                        <p>Strengthened programming and logical thinking skills.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="card experience-cta">
+
+                    <span class="eyebrow">Looking Ahead</span>
+
+                    <h2>
+                        Growing Through
+                        <span class="highlight">Experience & Learning.</span>
+                    </h2>
+
+                    <p>
+                        I am passionate about technology, continuous learning
+                        and building useful software applications. I look forward
+                        to exploring new opportunities and growing as a Full Stack Developer.
+                    </p>
+
+                    <a href="projects.html" class="btn">
+                        Explore My Projects →
+                    </a>
+
+                    <a href="contact.html" class="btn btn-outline" style="margin-left:10px;">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <p>
+                © <span class="current-year">2026</span>
+                Dnyaneshwar Kotule. All Rights Reserved.
+            </p>
+
+            <p style="margin-top:10px;">
+                Designed & Developed with ❤️
+            </p>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
