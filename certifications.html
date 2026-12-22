@@ -1,0 +1,473 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Certifications | Dnyaneshwar Kotule</title>
+
+    <meta name="description"
+        content="Explore the certification section of Dnyaneshwar Kotule's portfolio. Certificate documents are kept private for security and privacy reasons.">
+
+    <meta name="author" content="Dnyaneshwar Kotule">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#080b18">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/script.js" defer></script>
+
+    <style>
+
+        /* CERTIFICATION PAGE */
+
+        .cert-hero {
+            padding: 90px 0;
+            text-align: center;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(101, 88, 237, .14), transparent 35%),
+                radial-gradient(circle at 85% 80%, rgba(168, 85, 247, .13), transparent 35%),
+                var(--surface2);
+        }
+
+        .cert-hero h1 {
+            font-size: clamp(38px, 5vw, 55px);
+            margin: 20px 0;
+        }
+
+        .cert-hero p {
+            color: var(--muted);
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .cert-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .privacy-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 55px 35px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .privacy-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient);
+        }
+
+        .privacy-icon {
+            width: 100px;
+            height: 100px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 25px;
+            border-radius: 50%;
+            background: var(--surface2);
+            border: 1px solid var(--border);
+            font-size: 48px;
+        }
+
+        .privacy-card h2 {
+            font-size: clamp(25px, 4vw, 35px);
+            margin-bottom: 18px;
+        }
+
+        .privacy-card > p {
+            max-width: 650px;
+            margin: 0 auto 20px;
+            color: var(--muted);
+            line-height: 1.8;
+        }
+
+        .privacy-notice {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            text-align: left;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 14px;
+            background: var(--surface2);
+            border: 1px solid var(--border);
+        }
+
+        .notice-icon {
+            font-size: 25px;
+        }
+
+        .privacy-notice h3 {
+            font-size: 17px;
+            margin-bottom: 7px;
+        }
+
+        .privacy-notice p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .privacy-status {
+            display: inline-block;
+            padding: 9px 18px;
+            border-radius: 30px;
+            background: rgba(22, 163, 74, .1);
+            color: #16a34a;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: .5px;
+            margin-bottom: 25px;
+        }
+
+        .cert-features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .cert-feature {
+            padding: 25px 15px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            text-align: center;
+            transition: .3s;
+        }
+
+        .cert-feature:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .cert-feature-icon {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .cert-feature h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .cert-feature p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .cert-cta {
+            text-align: center;
+            margin-top: 45px;
+        }
+
+        .cert-cta p {
+            color: var(--muted);
+            margin: 15px 0 25px;
+        }
+
+        @media(max-width: 650px) {
+
+            .privacy-card {
+                padding: 40px 22px;
+            }
+
+            .cert-features {
+                grid-template-columns: 1fr;
+            }
+
+            .privacy-notice {
+                padding: 16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                DK<span>.</span>
+            </a>
+
+            <ul class="nav-menu">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="certifications.html" class="active">Certificates</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="theme-toggle" type="button"
+                    aria-label="Switch theme">
+                    🌙
+                </button>
+
+                <button class="menu-toggle" type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE HERO -->
+
+        <section class="cert-hero">
+
+            <div class="container fade-in">
+
+                <span class="eyebrow">
+                    🏆 Professional Development
+                </span>
+
+                <h1>
+                    My <span class="highlight">Certifications</span>
+                </h1>
+
+                <p>
+                    A representation of my continuous learning,
+                    skill development and commitment to professional growth.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PRIVACY NOTICE -->
+
+        <section class="section">
+
+            <div class="container cert-container">
+
+                <div class="privacy-card fade-in">
+
+                    <div class="privacy-icon">
+                        🔒
+                    </div>
+
+                    <span class="privacy-status">
+                        🔐 PRIVATE & PROTECTED
+                    </span>
+
+                    <h2>
+                        Certificates Are
+                        <span class="highlight">Currently Hidden</span>
+                    </h2>
+
+                    <p>
+                        I value continuous learning and professional
+                        development. I have earned certificates through
+                        various learning experiences and educational
+                        activities.
+                    </p>
+
+                    <p>
+                        However, the original certificate documents
+                        and related personal information are not
+                        publicly displayed on this website due to
+                        privacy and security considerations.
+                    </p>
+
+
+                    <!-- PRIVACY INFORMATION -->
+
+                    <div class="privacy-notice">
+
+                        <div class="notice-icon">
+                            🛡️
+                        </div>
+
+                        <div>
+
+                            <h3>
+                                Privacy & Security Notice
+                            </h3>
+
+                            <p>
+                                To protect personal information,
+                                certificate IDs, verification details
+                                and other sensitive document information,
+                                the certificate section has been kept
+                                private by the owner.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <p>
+                        Thank you for understanding and respecting
+                        my decision to keep these documents private.
+                    </p>
+
+                    <a href="contact.html" class="btn">
+                        Contact Me →
+                    </a>
+
+                </div>
+
+
+                <!-- FEATURES -->
+
+                <div class="cert-features">
+
+                    <article class="cert-feature">
+
+                        <div class="cert-feature-icon">
+                            🎓
+                        </div>
+
+                        <h3>
+                            Continuous Learning
+                        </h3>
+
+                        <p>
+                            Always learning new concepts
+                            and technologies.
+                        </p>
+
+                    </article>
+
+
+                    <article class="cert-feature">
+
+                        <div class="cert-feature-icon">
+                            💻
+                        </div>
+
+                        <h3>
+                            Skill Development
+                        </h3>
+
+                        <p>
+                            Improving technical and
+                            professional abilities.
+                        </p>
+
+                    </article>
+
+
+                    <article class="cert-feature">
+
+                        <div class="cert-feature-icon">
+                            🚀
+                        </div>
+
+                        <h3>
+                            Professional Growth
+                        </h3>
+
+                        <p>
+                            Focused on building knowledge
+                            and career development.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- CTA -->
+
+                <div class="cert-cta">
+
+                    <h2>
+                        Interested in My
+                        <span class="highlight">
+                            Learning Journey?
+                        </span>
+                    </h2>
+
+                    <p>
+                        Explore my academic background,
+                        technical skills and development projects.
+                    </p>
+
+                    <a href="education.html" class="btn btn-outline">
+                        View Education
+                    </a>
+
+                    <a href="skills.html" class="btn"
+                        style="margin-left:10px;">
+                        Explore Skills
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="projects.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <p>
+                © <span class="current-year">2026</span>
+                Dnyaneshwar Kotule. All Rights Reserved.
+            </p>
+
+            <p style="margin-top:10px;">
+                Designed & Developed with ❤️
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
