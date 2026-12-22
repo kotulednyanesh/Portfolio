@@ -250,7 +250,7 @@ if (contactForm) {
             contactForm.reset();
 
             showStatus(
-                "Request submitted. Please check your Google Sheet.",
+                "Request submitted.",
                 "success"
             );
 
